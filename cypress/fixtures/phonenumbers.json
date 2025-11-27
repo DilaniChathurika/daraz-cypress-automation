@@ -1,0 +1,8 @@
+{
+    
+  "valid":"705209200",
+  "invalid_long": "5454874455843666666666666",
+  "invalid_short": "123",
+  "invalid_letters": "abcd1234",
+  "invalid_special": "@@@12345"
+}
